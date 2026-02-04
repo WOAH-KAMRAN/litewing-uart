@@ -1,0 +1,180 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1858
+load:0x403c9700,len:0xd90
+load:0x403cc700,len:0x2f68
+entry 0x403c9930
+[0;32mI (24) boot: ESP-IDF v5.0.7-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time 12:41:27[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (27) boot: chip revision: v0.2[0m
+[0;32mI (31) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (41) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (46) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (51) boot: Enabling RNG early entropy source...[0m
+[0;32mI (56) boot: Partition Table:[0m
+[0;32mI (60) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (67) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (74) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (82) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (89) boot: End of partition table[0m
+[0;32mI (93) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=29a20h (170528) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=00039a48 vaddr=3fc9a800 size=050c8h ( 20680) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=0003eb18 vaddr=40374000 size=01500h (  5376) load[0m
+[0;32mI (135) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=9a890h (632976) map[0m
+[0;32mI (238) esp_image: segment 4: paddr=000da8b8 vaddr=40375500 size=1524ch ( 86604) load[0m
+[0;32mI (264) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (264) boot: Disabling RNG early entropy source...[0m
+[0;32mI (276) cpu_start: Multicore app[0m
+[0;32mI (276) cpu_start: Pro cpu up.[0m
+[0;32mI (276) cpu_start: Starting app cpu, entry point is 0x40375630[0m
+[0;32mI (0) cpu_start: App cpu up.[0m
+[0;32mI (294) cpu_start: Pro cpu start user code[0m
+[0;32mI (294) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (294) cpu_start: Application information:[0m
+[0;32mI (297) cpu_start: Project name:     ESPDrone[0m
+[0;32mI (302) cpu_start: App version:      1[0m
+[0;32mI (307) cpu_start: Compile time:     Feb  4 2026 12:56:27[0m
+[0;32mI (313) cpu_start: ELF file SHA256:  d2e78b391b9ac2a7...[0m
+[0;32mI (319) cpu_start: ESP-IDF:          v5.0.7-dirty[0m
+[0;32mI (324) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (329) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (334) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (338) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (346) heap_init: At 3FCB5FF0 len 00033720 (205 KiB): DRAM[0m
+[0;32mI (352) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (358) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: generic[0m
+[0;32mI (376) spi_flash: flash io: qio[0m
+[0;33mW (380) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (393) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (401) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (408) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (415) app_start: Starting scheduler on CPU0[0m
+[0;32mI (420) app_start: Starting scheduler on CPU1[0m
+[0;32mI (420) main_task: Started on CPU0[0m
+[0;32mI (430) main_task: Calling app_main()[0m
+[0;32mI (441) PLATFORM: set active config [0m
+[0;32mI (441) main_task: Returned from app_main()[0m
+[0;32mI (441) gpio: GPIO[9]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (452) gpio: GPIO[8]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (461) gpio: GPIO[7]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (471) pp: pp rom version: e7ae62f[0m
+[0;32mI (475) net80211: net80211 rom version: e7ae62f[0m
+I (481) wifi:wifi driver task: 3fcc1a64, prio:23, stack:6656, core=0
+[0;32mI (486) system_api: Base MAC address is not set[0m
+[0;32mI (491) system_api: read default base MAC address from EFUSE[0m
+I (501) wifi:wifi firmware version: 23fdf80
+I (501) wifi:wifi certification version: v7.0
+I (505) wifi:config NVS flash: enabled
+I (509) wifi:config nano formating: disabled
+I (513) wifi:Init data frame dynamic rx buffer num: 32
+I (518) wifi:Init static rx mgmt buffer num: 5
+I (522) wifi:Init management short buffer num: 32
+I (526) wifi:Init dynamic tx buffer num: 32
+I (530) wifi:Init static tx FG buffer num: 2
+I (534) wifi:Init static rx buffer size: 1600
+I (538) wifi:Init static rx buffer num: 10
+I (542) wifi:Init dynamic rx buffer num: 32
+[0;32mI (546) wifi_init: rx ba win: 6[0m
+[0;32mI (550) wifi_init: tcpip mbox: 32[0m
+[0;32mI (554) wifi_init: udp mbox: 6[0m
+[0;32mI (557) wifi_init: tcp mbox: 6[0m
+[0;32mI (561) wifi_init: tcp tx win: 5760[0m
+[0;32mI (565) wifi_init: tcp rx win: 5760[0m
+[0;32mI (569) wifi_init: tcp mss: 1440[0m
+[0;32mI (573) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (578) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (585) phy_init: phy_version 680,a6008b2,Jun  4 2024,16:41:10[0m
+I (620) wifi:mode : softAP (98:a3:16:d7:ba:b1)
+I (622) wifi:Total power save buffer number: 16
+I (623) wifi:Init max length of beacon: 752/752
+I (623) wifi:Init max length of beacon: 752/752
+[0;32mI (627) espnow: esp-now Version: 2.5.2[0m
+I (631) ESPNOW: espnow [version: 1.0] init
+[0;32mI (634) espnow: mac: 98:a3:16:d7:ba:b0, version: 2[0m
+[0;32mI (640) espnow: Enable main task[0m
+[0;32mI (644) espnow: main task entry[0m
+[0;32mI (645) WIFI_UDP: wifi_init_softap complete.SSID:LiteWing_98A316D7BAB1 password:12345678[0m
+[0;32mI (656) WIFI_UDP: Socket created[0m
+[0;32mI (660) WIFI_UDP: Socket bound, port 2390[0m
+[0;32mI (665) WIFI_UDP: UDP server create socket succeed[0m
+[0;32mI (1170) SYS: ----------------------------
+[0m
+[0;32mI (1170) SYS: ESPlane 2.0  is up and running!
+[0m
+[0;32mI (1170) I2CDRV:  i2c 1 driver install return = 0[0m
+[0;32mI (1174) EEPROM: spi_flash_init ... ![0m
+[0;32mI (1178) EEPROM: spi_flash_read ok ![0m
+Characterized using Default Vref
+[0;32mI (2441) I2CDRV:  i2c 0 driver install return = 0[0m
+[0;32mI (2442) SENSORS: MPU6050 I2C connection [OK].
+[0m
+[0;32mI (2810) ZR2: Z-down sensor [OK]
+[0m
+[0;32mI (2810) SENSORS: VL53L1X I2C connection [OK].
+[0m
+[0;32mI (2810) gpio: GPIO[42]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;33mW (2866) SENSORS: PMW3901 SPI connection [FAIL].
+[0m
+[0;32mI (2866) SENSORS: sensors init done[0m
+[0;32mI (2866) SENSORS: pitch_calib = 0.000000,roll_calib = 0.000000[0m
+[0;32mI (2871) gpio: GPIO[12]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:1 [0m
+[0;32mI (2881) ESTIMATOR: Using Complementary (1) estimator
+[0m
+[0;32mI (2886) POSITION_CONTROLLER: thrustBase = 24000,thrustMin  = 5000[0m
+[0;32mI (2893) SYS: wifilinkTest = 1 [0m
+[0;32mI (3397) SYS: pmTest = 1[0m
+[0;32mI (3397) SYS: workerTest = 1[0m
+[0;32mI (3397) SYS: systemTest = 1 [0m
+[0;32mI (3397) SYS: configblockTest = 1 [0m
+[0;32mI (3401) COMM: wifilinkTest = 1 [0m
+[0;32mI (3405) COMM: crtpTest = 1 [0m
+[0;32mI (3408) COMM: crtpserviceTest = 1 [0m
+[0;32mI (3412) COMM: platformserviceTest = 1 [0m
+[0;32mI (3417) COMM: consoleTest = 1 [0m
+[0;32mI (3421) COMM: paramTest = 1 [0m
+[0;32mI (3424) SYS: commTest = 1 [0m
+[0;32mI (3428) SYS: commanderTest = 1 [0m
+[0;32mI (5248) SYS: stabilizerTest = 1 [0m
+[0;32mI (5248) SYS: estimatorKalmanTaskTest = 1 [0m
+[0;32mI (5248) SYS: soundTest = 1 [0m
+No one-wire memory handler registered
+[0;32mI (5253) SYS: memTest = 1 [0m
+[0;32mI (5256) STAB: Wait for sensor calibration...
+[0m
+[0;32mI (5261) SYS: systemStart ! selftestPassed = 1[0m
+[0;32mI (6171) SYSLOAD: Task dump[0m
+[0;32mI (6172) SYSLOAD: Load	Stack left	Name	PRI[0m
+[0;32mI (6172) SYSLOAD: 1.35 	2512 	ZRANGER2 	5[0m
+[0;32mI (6173) SYSLOAD: 0.12 	2176 	Tmr Svc 	1[0m
+[0;32mI (6178) SYSLOAD: 86.67 	1244 	IDLE1 	0[0m
+[0;32mI (6183) SYSLOAD: 89.40 	1240 	IDLE0 	0[0m
+[0;32mI (6187) SYSLOAD: 0.02 	2316 	CRTP-RX 	2[0m
+[0;32mI (6192) SYSLOAD: 0.12 	3296 	PWRMGNT 	1[0m
+[0;32mI (6196) SYSLOAD: 0.04 	2176 	tiT 	18[0m
+[0;32mI (6201) SYSLOAD: 0.20 	3052 	STABILIZER 	7[0m
+[0;32mI (6205) SYSLOAD: 0.01 	1672 	sys_evt 	20[0m
+[0;32mI (6210) SYSLOAD: 0.06 	1932 	espnow_main 	1[0m
+[0;32mI (6215) SYSLOAD: 0.00 	3352 	UDP_TX 	2[0m
+[0;32mI (6220) SYSLOAD: 0.00 	2972 	UDP_RX 	2[0m
+[0;32mI (6224) SYSLOAD: 0.00 	3304 	WIFILINK 	2[0m
+[0;32mI (6229) SYSLOAD: 0.00 	2316 	LOG 	2[0m
+[0;32mI (6233) SYSLOAD: 0.00 	2344 	CRTP-TX 	2[0m
+[0;32mI (6238) SYSLOAD: 0.00 	1296 	PARAM 	2[0m
+[0;32mI (6242) SYSLOAD: 0.00 	1248 	CMDHL 	3[0m
+[0;32mI (6247) SYSLOAD: 7.06 	524 	ipc1 	5[0m
+[0;32mI (6251) SYSLOAD: 0.00 	2040 	KALMAN 	4[0m
+[0;32mI (6255) SYSLOAD: 0.00 	1284 	MEM 	2[0m
+[0;32mI (6260) SYSLOAD: 3.88 	3412 	SYSTEM 	1[0m
+[0;32mI (6264) SYSLOAD: 0.00 	1268 	LEDSEQCMD 	1[0m
+[0;32mI (6269) SYSLOAD: 0.04 	3184 	esp_timer 	22[0m
+[0;32mI (6274) SYSLOAD: 1.84 	4208 	wifi 	23[0m
+[0;32mI (6278) SYSLOAD: 1.94 	4084 	SENSORS 	6[0m
+[0;32mI (6283) SYSLOAD: 6.81 	568 	ipc0 	24[0m
+[0;32mI (6287) SYSLOAD: Free heap: 163188 bytes[0m

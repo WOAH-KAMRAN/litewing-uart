@@ -1,0 +1,128 @@
+[0/1] Re-running CMake...
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general does not contain a CMakeLists.txt file. No component will be added
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices does not contain a CMakeLists.txt file. No component will be added
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/spi_devices does not contain a CMakeLists.txt file. No component will be added
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/core does not contain a CMakeLists.txt file. No component will be added
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers does not contain a CMakeLists.txt file. No component will be added
+-- Component directory C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/lib does not contain a CMakeLists.txt file. No component will be added
+-- ccache will be used for faster recompilation
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+Processing 3 dependencies:
+[1/3] espressif/cmake_utilities (0.5.3)
+[2/3] espressif/esp-now (2.5.2)
+[3/3] idf (5.0.7)
+-- Project sdkconfig file C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig
+Loading defaults file C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults...
+C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults:1 CONFIG_ESP32_PHY_MAX_WIFI_TX_POWER was replaced with CONFIG_ESP_PHY_MAX_WIFI_TX_POWER
+C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults:2 CONFIG_ESP32_PHY_MAX_TX_POWER was replaced with CONFIG_ESP_PHY_MAX_TX_POWER
+Loading defaults file C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults.esp32s3...
+C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults.esp32s3:2 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240 was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240
+C:/Users/dell/Desktop/pmw390int/LiteWing-main/sdkconfig.defaults.esp32s3:3 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_MHZ was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ
+-- Could NOT find Threads (missing: Threads_FOUND) 
+-- App "ESPDrone" version: 1
+-- Adding linker script C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_system/ld/esp32s3/sections.ld.in
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- ESP_NOW: 2.5.2
+-- Components: adc app_trace app_update bootloader bootloader_support bt buzzer cmock config console crazyflie cxx deck driver dsp_lib eeprom efuse esp-tls esp_adc esp_app_format esp_common esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_netif esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_system esp_timer esp_wifi espcoredump espressif__cmake_utilities espressif__esp-now esptool_py fatfs freertos hal heap hmc5883l http_parser i2c_bus idf_test ieee802154 json led log lwip main mbedtls motors mpu6050 mqtt ms5611 newlib nvs_flash openthread partition_table perfmon platform pmw3901 protobuf-c protocomm pthread sdmmc soc spi_flash spiffs tcp_transport touch_element ulp unity usb vfs vl53l0 vl53l1 wear_levelling wifi wifi_provisioning wpa_supplicant xtensa
+-- Component paths: C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general/adc C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/app_trace C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/app_update C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/bootloader C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/bootloader_support C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/bt C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general/buzzer C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/cmock C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/config C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/console C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/core/crazyflie C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/cxx C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/deck C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/driver C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/lib/dsp_lib C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/eeprom C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/efuse C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp-tls C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_adc C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_app_format C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_common C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_eth C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_event C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_gdbstub C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_hid C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_http_client C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_http_server C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_https_ota C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_https_server C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_hw_support C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_lcd C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_local_ctrl C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_netif C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_partition C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_phy C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_pm C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_psram C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_ringbuf C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_rom C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_system C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_timer C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esp_wifi C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/espcoredump C:/Users/dell/Desktop/pmw390int/LiteWing-main/managed_components/espressif__cmake_utilities C:/Users/dell/Desktop/pmw390int/LiteWing-main/managed_components/espressif__esp-now C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esptool_py C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/fatfs C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/freertos C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/hal C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/heap C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/hmc5883l C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/http_parser C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_bus C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/idf_test C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/ieee802154 C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/json C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general/led C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/log C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/lwip C:/Users/dell/Desktop/pmw390int/LiteWing-main/main C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/mbedtls C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general/motors C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/mpu6050 C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/mqtt C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/ms5611 C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/newlib C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/nvs_flash C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/openthread C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/partition_table C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/perfmon C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/platform C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/spi_devices/pmw3901 C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/protobuf-c C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/protocomm C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/pthread C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/sdmmc C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/soc C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/spi_flash C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/spiffs C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/tcp_transport C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/touch_element C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/ulp C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/unity C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/usb C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/vfs C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/vl53l0 C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/i2c_devices/vl53l1 C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/wear_levelling C:/Users/dell/Desktop/pmw390int/LiteWing-main/components/drivers/general/wifi C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/wifi_provisioning C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/wpa_supplicant C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/xtensa
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/Users/dell/Desktop/pmw390int/LiteWing-main/build
+[1/15] Building C object esp-idf/pmw3901/CMakeFiles/__idf_pmw3901.dir/flowdeck_v1v2.c.obj
+[2/15] Building C object esp-idf/buzzer/CMakeFiles/__idf_buzzer.dir/piezo.c.obj
+[3/15] Building C object esp-idf/pmw3901/CMakeFiles/__idf_pmw3901.dir/optical_flow_uart.c.obj
+[4/15] Building C object esp-idf/crazyflie/CMakeFiles/__idf_crazyflie.dir/hal/src/sensors_mpu6050_hm5883L_ms5611.c.obj
+[5/15] Linking C static library esp-idf\crazyflie\libcrazyflie.a
+[6/15] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D C:\Users\dell\Desktop\pmw390int\LiteWing-main\build\bootloader\esp-idf\esptool_py && C:\Espressif5.0.7\python_env\idf5.0_py3.11_env\Scripts\python.exe C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/bootloader/bootloader.bin"
+Bootloader binary size 0x55b0 bytes. 0x2a50 bytes (33%) free.
+[7/13] Linking C static library esp-idf\pmw3901\libpmw3901.a
+[8/13] Linking C static library esp-idf\buzzer\libbuzzer.a
+[9/13] Generating ld/sections.ld
+[10/13] Linking CXX executable ESPDrone.elf
+c:/espressif5.0.7/tools/xtensa-esp32s3-elf/esp-2022r1-11.2.0/xtensa-esp32s3-elf/bin/../lib/gcc/xtensa-esp32s3-elf/11.2.0/../../../../xtensa-esp32s3-elf/bin/ld.exe: missing --end-group; added as last command line option
+[11/13] Generating binary image from built executable
+esptool.py v4.7.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/ESPDrone.bin
+[12/13] cmd.exe /C "cd /D C:\Users\dell\Desktop\pmw390int\LiteWing-main\build\esp-idf\esptool_py && C:\Espressif5.0.7\python_env\idf5.0_py3.11_env\Scripts\python.exe C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/partition_table/partition-table.bin C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/ESPDrone.bin"
+ESPDrone.bin binary size 0xdce80 bytes. Smallest app partition is 0x100000 bytes. 0x23180 bytes (14%) free.
+[12/13] cmd.exe /C "cd /D C:\Espressif5.0.7\frameworks\esp-idf-v5.0.7\components\esptool_py && C:\Espressif5.0.7\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7 -D SERIAL_TOOL=C:/Espressif5.0.7/python_env/idf5.0_py3.11_env/Scripts/python.exe;;C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Users/dell/Desktop/pmw390int/LiteWing-main/build -P C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM4 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 ESPDrone.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.7.0
+Serial port COM4
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 98:a3:16:d7:ba:b0
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000ecfff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 21936 bytes to 13864...
+Writing at 0x00000000... (100 %)
+Wrote 21936 bytes (13864 compressed) at 0x00000000 in 0.5 seconds (effective 387.9 kbit/s)...
+Hash of data verified.
+Compressed 904832 bytes to 598653...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001c435... (5 %)
+Writing at 0x00027e2c... (8 %)
+Writing at 0x0002cd93... (10 %)
+Writing at 0x00033d1c... (13 %)
+Writing at 0x0003f776... (16 %)
+Writing at 0x00045590... (18 %)
+Writing at 0x0004ad73... (21 %)
+Writing at 0x00050496... (24 %)
+Writing at 0x0005592a... (27 %)
+Writing at 0x0005ac2a... (29 %)
+Writing at 0x000608b8... (32 %)
+Writing at 0x00066518... (35 %)
+Writing at 0x0006b80c... (37 %)
+Writing at 0x0007074d... (40 %)
+Writing at 0x000757d4... (43 %)
+Writing at 0x0007a6f4... (45 %)
+Writing at 0x0007fbd7... (48 %)
+Writing at 0x00085144... (51 %)
+Writing at 0x0008a34b... (54 %)
+Writing at 0x0008fa55... (56 %)
+Writing at 0x00094af0... (59 %)
+Writing at 0x00099bd9... (62 %)
+Writing at 0x0009eb70... (64 %)
+Writing at 0x000a3ecf... (67 %)
+Writing at 0x000a9115... (70 %)
+Writing at 0x000ae383... (72 %)
+Writing at 0x000b3c85... (75 %)
+Writing at 0x000b8dac... (78 %)
+Writing at 0x000bded3... (81 %)
+Writing at 0x000c3507... (83 %)
+Writing at 0x000c8dcc... (86 %)
+Writing at 0x000d2ad8... (89 %)
+Writing at 0x000d99b2... (91 %)
+Writing at 0x000df0d9... (94 %)
+Writing at 0x000e48a9... (97 %)
+Writing at 0x000e9d4a... (100 %)
+Wrote 904832 bytes (598653 compressed) at 0x00010000 in 13.6 seconds (effective 533.5 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 908.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

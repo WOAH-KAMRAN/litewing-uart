@@ -1,0 +1,85 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D C:\Users\dell\Desktop\pmw390int\LiteWing-main\build\bootloader\esp-idf\esptool_py && C:\Espressif5.0.7\python_env\idf5.0_py3.11_env\Scripts\python.exe C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/bootloader/bootloader.bin"
+Bootloader binary size 0x55b0 bytes. 0x2a50 bytes (33%) free.
+[2/8] Building C object esp-idf/pmw3901/CMakeFiles/__idf_pmw3901.dir/flowdeck_v1v2.c.obj
+[3/8] Linking C static library esp-idf\pmw3901\libpmw3901.a
+[4/8] Generating ld/sections.ld
+[5/8] Linking CXX executable ESPDrone.elf
+c:/espressif5.0.7/tools/xtensa-esp32s3-elf/esp-2022r1-11.2.0/xtensa-esp32s3-elf/bin/../lib/gcc/xtensa-esp32s3-elf/11.2.0/../../../../xtensa-esp32s3-elf/bin/ld.exe: missing --end-group; added as last command line option
+[6/8] Generating binary image from built executable
+esptool.py v4.7.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/ESPDrone.bin
+[7/8] cmd.exe /C "cd /D C:\Users\dell\Desktop\pmw390int\LiteWing-main\build\esp-idf\esptool_py && C:\Espressif5.0.7\python_env\idf5.0_py3.11_env\Scripts\python.exe C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/partition_table/partition-table.bin C:/Users/dell/Desktop/pmw390int/LiteWing-main/build/ESPDrone.bin"
+ESPDrone.bin binary size 0xdce50 bytes. Smallest app partition is 0x100000 bytes. 0x231b0 bytes (14%) free.
+[7/8] cmd.exe /C "cd /D C:\Espressif5.0.7\frameworks\esp-idf-v5.0.7\components\esptool_py && C:\Espressif5.0.7\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7 -D SERIAL_TOOL=C:/Espressif5.0.7/python_env/idf5.0_py3.11_env/Scripts/python.exe;;C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Users/dell/Desktop/pmw390int/LiteWing-main/build -P C:/Espressif5.0.7/frameworks/esp-idf-v5.0.7/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM4 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 ESPDrone.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.7.0
+Serial port COM4
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 98:a3:16:d7:ba:b0
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000ecfff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 21936 bytes to 13864...
+Writing at 0x00000000... (100 %)
+Wrote 21936 bytes (13864 compressed) at 0x00000000 in 0.5 seconds (effective 377.4 kbit/s)...
+Hash of data verified.
+Compressed 904784 bytes to 598598...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001c439... (5 %)
+Writing at 0x00027e31... (8 %)
+Writing at 0x0002cd95... (10 %)
+Writing at 0x00033d1d... (13 %)
+Writing at 0x0003f775... (16 %)
+Writing at 0x00045594... (18 %)
+Writing at 0x0004ad81... (21 %)
+Writing at 0x000504a2... (24 %)
+Writing at 0x00055934... (27 %)
+Writing at 0x0005ac2f... (29 %)
+Writing at 0x000608c0... (32 %)
+Writing at 0x00066532... (35 %)
+Writing at 0x0006b814... (37 %)
+Writing at 0x00070758... (40 %)
+Writing at 0x000757e9... (43 %)
+Writing at 0x0007a70a... (45 %)
+Writing at 0x0007fbf5... (48 %)
+Writing at 0x00085165... (51 %)
+Writing at 0x0008a370... (54 %)
+Writing at 0x0008fa6b... (56 %)
+Writing at 0x00094b05... (59 %)
+Writing at 0x00099c03... (62 %)
+Writing at 0x0009eb91... (64 %)
+Writing at 0x000a3edf... (67 %)
+Writing at 0x000a912a... (70 %)
+Writing at 0x000ae39d... (72 %)
+Writing at 0x000b3c9d... (75 %)
+Writing at 0x000b8dd4... (78 %)
+Writing at 0x000bdef0... (81 %)
+Writing at 0x000c351e... (83 %)
+Writing at 0x000c8de4... (86 %)
+Writing at 0x000d2af7... (89 %)
+Writing at 0x000d99d8... (91 %)
+Writing at 0x000df0eb... (94 %)
+Writing at 0x000e48f3... (97 %)
+Writing at 0x000e9d58... (100 %)
+Wrote 904784 bytes (598598 compressed) at 0x00010000 in 13.6 seconds (effective 532.1 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 775.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
